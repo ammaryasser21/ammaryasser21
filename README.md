@@ -1,10 +1,6 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0A0A09&height=200&section=header&text=AMMAR%20YASSER&fontSize=64&fontColor=F4F3EF&fontAlignY=42&desc=%2F%2F%20FULL-STACK%20DEVELOPER&descSize=20&descAlignY=66&stroke=262623&strokeWidth=2" alt="Ammar Yasser" />
+  <img src="./IMG-20261126-WA0047.jpg" alt="Ammar Yasser - Full-Stack Developer" width="100%" />
 </div>
-
-<h2 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=28&duration=3500&pause=1200&color=FF4F00&center=true&vCenter=true&width=700&height=60&lines=Full-Stack+Developer;React+%7C+Next.js+%7C+Node.js;Clean+UI.+Solid+Backend." alt="Typing animation" />
-</h2>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ammaryasser21&label=PROFILE+VIEWS&color=FF4F00&style=for-the-badge" alt="Profile views" />
@@ -80,6 +76,4 @@
   <a href="https://ammar-dev-protofolio.vercel.app"><img src="https://img.shields.io/badge/-Portfolio-0A0A09?style=for-the-badge&logo=vercel&logoColor=FF4F00" alt="Portfolio" /></a>
 </p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0A0A09&height=80&section=footer&stroke=262623&strokeWidth=2" alt="" />
-</div>
+<p align="center"><sub>// DESIGNED &amp; BUILT BY AMMAR YASSER</sub></p>
